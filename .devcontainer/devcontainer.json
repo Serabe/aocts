@@ -1,0 +1,13 @@
+{
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:latest",
+  "features": {
+    "ghcr.io/shyim/devcontainers-features/bun:0": {},
+  },
+  "postCreateCommand": "bun install",
+  "customizations": {
+    "vscode": {
+      "extensions": ["oven.bun-vscode"],
+    },
+  },
+  "forwardPorts": [3000],
+}
